@@ -59,7 +59,7 @@
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=MaykInvest&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="Contribution graph" />
+  <img src="https://streak-stats.demolab.com?user=MaykInvest&theme=tokyonight&hide_border=true&background=00000000&ring=2ea043&fire=2ea043&currStreakLabel=2ea043" alt="GitHub streak" />
 </p>
 
 ### 💭 Dev Quote
