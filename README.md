@@ -14,16 +14,16 @@
 **Current Focus:** Transitioning into Data Science & Machine Learning, leveraging my technical experience to solve problems.  
 **Core Tools:** VS Code, Jupyter Notebook, Python, SQL.
 
-🌱 I'm currently learning **ML Engineering with Python & Flask**  
+🌱 I'm currently learning **ML Engineering with Python & Django**  
 ⚡ Fun fact: **I once had to drive for three hours because three different people swore a server was faulty. Turns out, it was just... turned off. I pressed the power button and left. 😅**
 
 ### 🛠️ Tech Stack
 
 #### 🐍 Back-end & Web
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
@@ -56,10 +56,10 @@
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=MaykInvest&layout=compact&theme=tokyonight&title_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="Top languages" />
 </p>
 
-### 📈 Commit Activity
+### 📈 Contribution Graph
 
 <p align="center">
-  <img src="./commits.svg" alt="Contributions in the last 30 days" />
+  <img src="https://streak-stats.demolab.com?user=MaykInvest&theme=tokyonight&hide_border=true&background=00000000&ring=2ea043&fire=2ea043&currStreakLabel=2ea043" alt="GitHub streak" />
 </p>
 
 ### 💭 Dev Quote
