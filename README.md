@@ -23,7 +23,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
@@ -59,7 +59,7 @@
 ### 📈 Commit Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MaykInvest&bg_color=1a1b27&color=70a5fd&line=2ea043&point=ffffff&area=true&area_color=2ea043&hide_border=true&custom_title=Contributions%20-%20last%2031%20days" alt="GitHub activity graph" />
+  <img src="./commits.svg" alt="Contributions in the last 30 days" />
 </p>
 
 ### 💭 Dev Quote
